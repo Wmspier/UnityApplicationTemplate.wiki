@@ -1,7 +1,7 @@
 # Welcome to the Wiki for my Unity Application Template
 The Unity Application Template is intended to simplify creating a GUI-centric Unity application in C#.  Currently it contains the following features:
-* [Generic Event System](https://github.com/Wmspier/UnityApplicationTemplate/wiki/Generic_Event_System)
-* Model-View-Controller Framework
+* [Generic Event System](https://github.com/Wmspier/UnityApplicationTemplate/wiki/Generic-Event-System)
+* [Model-View-Controller Framework](https://github.com/Wmspier/UnityApplicationTemplate/wiki/Model-View-Controller Framework)
 * Navigation Controller
 * Popup Controller
 * Some General Examples
